@@ -1,0 +1,17 @@
+/* Carousel.css */
+.carouselContainer {
+  display: flex;
+  overflow-x: auto;           /* keep scroll functionality */
+  scroll-snap-type: x mandatory;
+  gap: 20px;
+  padding: 20px;
+  scroll-behavior: smooth;
+
+  /* Hide scrollbar */
+  -ms-overflow-style: none;   /* IE & Edge */
+  scrollbar-width: none;      /* Firefox */
+}
+
+.carouselContainer::-webkit-scrollbar {
+  display: none;              /* Chrome, Safari, Opera */
+}

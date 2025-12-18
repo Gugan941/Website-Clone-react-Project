@@ -1,0 +1,46 @@
+
+.year-buttons {
+  margin-bottom: 2rem;
+  margin-left:60rem;
+}
+
+.year-buttons button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1.5rem;
+  border: 1px solid #ccc;
+  background-color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.year-buttons button.active {
+  background-color: #ffcc80;
+  font-weight: bold;
+}
+
+.awards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.award-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  width: 180px;
+  padding: 1rem;
+  background-color: #fff8f0;
+}
+
+.award-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.award-card p {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
